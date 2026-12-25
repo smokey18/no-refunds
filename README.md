@@ -40,10 +40,6 @@ Your receipt slides down once a day, at 6 PM unless you change it.
 - Click the tired receipt in your menu bar for past receipts and Settings.
 - In Settings, change the shortcut, choose how many apps to list, hide some, or save every receipt to a folder.
 
-<p align="center">
-  <img src="docs/readme/receipts.png" alt="Three receipts ending with: Goldfish discount applied, Did you remember to blink, and Please go outside">
-</p>
-
 ## Licence
 
 [MIT](LICENSE)
