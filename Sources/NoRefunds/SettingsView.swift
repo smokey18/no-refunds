@@ -28,6 +28,7 @@ struct SettingsView: View {
             Section {
                 DatePicker("Show receipt at", selection: printTime, displayedComponents: .hourAndMinute)
                     .onChange(of: printMinutes) { onPrintTimeChange() }
+                ShortcutRecorder()
             }
             Section {
                 Toggle("Auto-save receipts", isOn: Binding(get: { autoSave }, set: setAutoSave))

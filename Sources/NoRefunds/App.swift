@@ -25,7 +25,7 @@ import SwiftUI
         statusItem.menu = menu
         tracker.onPrint = { [weak self] in self?.show($0, problem: $1) }
         tracker.start()
-        Shortcut.register { [weak self] in self?.toggleReceipt() }
+        Hotkey.start { [weak self] in self?.toggleReceipt() }
     }
 
     func applicationShouldHandleReopen(_ sender: NSApplication, hasVisibleWindows: Bool) -> Bool {
@@ -51,8 +51,8 @@ import SwiftUI
     func menuNeedsUpdate(_ menu: NSMenu) {
         menu.removeAllItems()
         let today = add("Today's receipt", #selector(printToday), to: menu)
-        today.keyEquivalent = "r"
-        today.keyEquivalentModifierMask = [.control, .option, .command]
+        today.keyEquivalent = Settings.shortcut.key
+        today.keyEquivalentModifierMask = Settings.shortcut.flags
 
         let past = NSMenu()
         for date in store.pastDates(before: tracker.day.date).prefix(14) {

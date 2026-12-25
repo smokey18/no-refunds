@@ -15,6 +15,13 @@ enum Settings {
         set { UserDefaults.standard.set(newValue.sorted(), forKey: "hiddenApps") }
     }
 
+    static var shortcut: Shortcut {
+        get {
+            UserDefaults.standard.data(forKey: "shortcut").flatMap { try? JSONDecoder().decode(Shortcut.self, from: $0) } ?? Shortcut()
+        }
+        set { UserDefaults.standard.set(try? JSONEncoder().encode(newValue), forKey: "shortcut") }
+    }
+
     static var showInMenuBar: Bool { UserDefaults.standard.bool(forKey: "showInMenuBar") }
 
     static func registerDefaults() {

@@ -30,15 +30,15 @@ brew install --cask smokey18/tap/no-refunds
 
 Then open No Refunds from Spotlight.
 
-The app isn't signed with a paid Apple developer account, so the install clears the block macOS would normally put on it. You can check the code here or build it yourself with `./build.sh`.
+The app isn't signed with a paid Apple developer account, so the install clears the block macOS would normally put on it. You can check the code here or build it yourself with `./build.sh`
 
 ## Use
 
 Your receipt slides down once a day, at 6 PM unless you change it.
 
-- Press **⌃⌥⌘R** to see today's receipt at any time, and again to close it.
+- Press **⌃⇧R** (Control, Shift and R) to see today's receipt at any time, and again to close it.
 - Click the tired receipt in your menu bar for past receipts and Settings.
-- In Settings, choose how many apps to list, hide some, or save every receipt to a folder.
+- In Settings, change the shortcut, choose how many apps to list, hide some, or save every receipt to a folder.
 
 <p align="center">
   <img src="docs/readme/receipts.png" alt="Three receipts ending with: Goldfish discount applied, Did you remember to blink, and Please go outside">
