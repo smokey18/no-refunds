@@ -4,7 +4,7 @@
 </h1>
 
 <p align="center">
-  Your day on your Mac, printed as a shop receipt. All time is non-refundable.
+  A Mac app that turns your day into a shop receipt. All time is non-refundable.
 </p>
 
 <p align="center">
@@ -17,24 +17,29 @@
   <img src="docs/readme/receipt.png" alt="A receipt listing five apps, how often each was opened and for how long, with a total of 6h 25m">
 </p>
 
-See which apps took your time, how often you switched and how long you stayed focused. It all stays on your Mac.
+Once a day, a receipt slides down your screen with the apps you used, how long you spent in each and how often you switched between them. Your history never leaves your Mac.
 
 ## Install
 
-On an Apple silicon Mac with macOS 14 or newer, using [Homebrew](https://brew.sh):
+You need a Mac with Apple silicon (M1 or newer), macOS 14 or newer, and [Homebrew](https://brew.sh). Paste this into Terminal:
 
 ```sh
 brew install --cask smokey18/tap/no-refunds
 ```
 
-Then open No Refunds from Spotlight.
+Then open No Refunds from Spotlight. A small receipt appears in your menu bar.
 
-The app isn't signed by Apple yet, so the install also clears the warning macOS would normally show.
+No Refunds isn't signed by Apple yet, so the install also clears the warning macOS would normally show.
+
+To update later, run `brew upgrade no-refunds`
 
 ## Use
 
-Your receipt slides down every day at 6 PM.
+Your receipt appears at 6 PM, once you've used your Mac for at least 10 minutes that day. To see it sooner, press **⌃⇧R** (Control, Shift and R).
 
-- Press **⌃⇧R** (Control, Shift and R) to see it at any time.
-- Click the receipt in your menu bar for past receipts and Settings.
-- In Settings, change the time or shortcut, hide apps, or save every receipt to a folder.
+Click the receipt in your menu bar for past receipts and Settings, where you can:
+
+- open No Refunds at login, so it doesn't miss any of your day
+- change the time or the shortcut
+- list your top 3, 5 or 10 apps, and hide any you'd rather not show
+- auto-save every receipt to a folder as an image or PDF
