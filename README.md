@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/readme/receipt.png" alt="A receipt listing five apps, how often each was opened and for how long, with a total of 6h 25m">
+  <img src="docs/readme/demo.gif" alt="A receipt slides down from the Mac menu bar at 6 PM, listing the apps used that day, how often each was opened and the total time">
 </p>
 
 Once a day, a receipt slides down your screen with the apps you used, how long you spent in each and how often you switched between them. Your history never leaves your Mac.
