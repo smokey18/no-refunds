@@ -38,7 +38,7 @@ final class Tracker {
     }
 
     private var frontApp: String? {
-        guard let app = NSWorkspace.shared.frontmostApplication,
+        guard let app = NSWorkspace.shared.frontmostApplication, app.activationPolicy == .regular,
               app.bundleIdentifier != Bundle.main.bundleIdentifier, !isLocked
         else { return nil }
         return app.localizedName
